@@ -486,6 +486,37 @@ p {
   height: 1rem;
 }
 
+.card-foot .signature,
+.signature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: fit-content;
+  margin: 0.6rem auto 0;
+  padding: 0.2rem 0.35rem;
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+}
+
+.signature:hover {
+  color: var(--gold);
+}
+
+.signature img {
+  display: block;
+  width: auto;
+  height: 1.15rem;
+}
+
+.menu-foot {
+  margin-top: 2rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line-soft);
+}
+
 .menu-screen {
   position: relative;
   width: min(100%, 46rem);

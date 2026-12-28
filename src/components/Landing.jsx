@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { ClockIcon, CutleryIcon, PinIcon, WhatsAppIcon, ChevronIcon, InstagramIcon } from './Icons.jsx'
 import Arrival from './Arrival.jsx'
+import Signature from './Signature.jsx'
 import Scenery, { CardSmoke } from './Scenery.jsx'
 import { destinations, site } from '../data/site.js'
 
@@ -129,6 +130,7 @@ export default function Landing({ onOpenView }) {
               <InstagramIcon />
               <span>{site.instagramHandle}</span>
             </a>
+            <Signature />
           </footer>
           </div>
           </article>
