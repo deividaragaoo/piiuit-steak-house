@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Landing from './components/Landing.jsx'
 import Menu from './components/Menu.jsx'
+import Signature from './components/Signature.jsx'
 
 function viewFromLocation() {
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
@@ -45,6 +46,9 @@ export default function App() {
           />
         </div>
         <Menu />
+        <footer className="menu-foot">
+          <Signature />
+        </footer>
       </main>
     )
   }
